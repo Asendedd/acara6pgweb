@@ -1,0 +1,25 @@
+{
+"type": "FeatureCollection",
+"name": "jumlah_pddk",
+"features": [
+{ "type": "Feature", "properties": { "KodeKec": 530601, "Kecamatan": "Wulanggitang", " Penduduk": 15262 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530602, "Kecamatan": "Titehena", " Penduduk": 13577 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530603, "Kecamatan": "Larantuka", " Penduduk": 41696 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530604, "Kecamatan": "Ile Mandiri", " Penduduk": 12409 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530605, "Kecamatan": "Tanjung Bunga", " Penduduk": 14990 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530606, "Kecamatan": "Solor Barat", " Penduduk": 11836 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530607, "Kecamatan": "Solor Timur", " Penduduk": 17134 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530608, "Kecamatan": "Adonara Barat", " Penduduk": 14101 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530609, "Kecamatan": "Wotan Ulu Mado", " Penduduk": 10777 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530610, "Kecamatan": "Adonara Timur", " Penduduk": 31645 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530611, "Kecamatan": "Kelubagolit", " Penduduk": 13561 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530612, "Kecamatan": "Witihama", " Penduduk": 18694 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530613, "Kecamatan": "Ile Boleng", " Penduduk": 18727 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530614, "Kecamatan": "Demon Pagong", " Penduduk": 5117 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530615, "Kecamatan": "Lewo Lema", " Penduduk": 10328 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530616, "Kecamatan": "Ilebura", " Penduduk": 8009 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530617, "Kecamatan": "Adonara", " Penduduk": 12590 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530618, "Kecamatan": "Adonara Tengah", " Penduduk": 14301 }, "geometry": null },
+{ "type": "Feature", "properties": { "KodeKec": 530619, "Kecamatan": "Solor Selatan", " Penduduk": 7769 }, "geometry": null }
+]
+}
